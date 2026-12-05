@@ -1,0 +1,2 @@
+Aim: Write a program to print the following patterns: (a) left-aligned star triangle
+(b) right-aligned star triangle

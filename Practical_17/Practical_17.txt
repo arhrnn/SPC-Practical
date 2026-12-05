@@ -1,0 +1,2 @@
+Aim: Write the program to print the following pattern (6x6 multiplication table
+pattern)
