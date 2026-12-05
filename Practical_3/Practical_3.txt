@@ -1,3 +1,13 @@
 Aim: Write a program using macros and preprocessor directives. Use #define to
 create constants and include stdio.h. Demonstrate the effect of comments in
 your code.
+
+Concept Used:
+Preprocessor directives start with # and are processed before actual compilation begins. The #define directive creates symbolic constants (PI, MAX) and parameterized macros (SQUARE(x)), replacing every occurrence in the source code via text substitution without allocating memory. Enclosing macro arguments and expressions in parentheses prevents operator precedence bugs during expansion. Format specifiers such as %.5f, %.2f, and %d control precision and data representation inside printf(), while single-line (//) and multi-line (/* */) comments are ignored by the compiler.
+
+Relevant Details:
+
+Language / Compiler : C (GCC / MinGW)
+Compilation & Run   :
+gcc Practical_3.c -o Practical_3 && ./Practical_3
+Status              : Completed and verified with output screenshot in the root PDF file.

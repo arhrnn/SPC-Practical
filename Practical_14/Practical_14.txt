@@ -1,1 +1,10 @@
 Aim: Implement a program to generate the Fibonacci series.
+
+Concept Used:
+An entry-controlled while loop combined with state-updating variables generates the Fibonacci sequence iteratively up to a user-specified number of terms. Two seed variables (first = 0 and second = 1) track the current and next numbers in the series; during each pass (while i < terms), the current value of first is printed, the sum of the two preceding terms is computed (nextTerm = first + second), and the variables shift forward (first = second; second = nextTerm) before incrementing the counter (i++).
+
+Relevant Details:
+Language / Compiler : C (GCC / MinGW)
+Compilation & Run   :
+gcc Practical_14.c -o Practical_14 && ./Practical_14
+Status              : Completed and verified with output screenshot in the root PDF file.

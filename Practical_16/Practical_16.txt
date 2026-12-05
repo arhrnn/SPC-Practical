@@ -1,2 +1,11 @@
 Aim: Write a program to print the following patterns: (a) left-aligned star triangle
 (b) right-aligned star triangle
+
+Concept Used:
+Nested index-based for loops generate two-dimensional geometric star patterns by coordinating row and column counters. In Pattern (a), the outer loop (i from 1 to n) controls the rows while a single inner loop (j from 1 to i) prints an increasing count of asterisks per row to form a left-aligned right triangle. In Pattern (b), two sequential inner loops operate inside each outer row iteration: the first prints decreasing leading spaces (n - i) to center-align the row, and the second prints i space-separated asterisks to build a centered pyramid, with a newline (\n) advancing to the next row after each outer pass.
+
+Relevant Details:
+Language / Compiler : C (GCC / MinGW)
+Compilation & Run   :
+gcc Practical_16.c -o Practical_16 && ./Practical_16
+Status              : Completed and verified with output screenshot in the root PDF file.

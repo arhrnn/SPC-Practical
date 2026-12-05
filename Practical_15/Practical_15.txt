@@ -1,3 +1,12 @@
 Aim: Write the following programs using switch case statement: (i) To check that
 an input alphabet is vowel or consonant (ii) To check whether a number is
 positive, negative or zero
+
+Concept Used:
+A switch statement evaluates an integral or character expression against multiple case labels, using intentional case fall-through to group all lowercase and uppercase vowels under a single execution block before terminating with break. Inside the default branch, relational range checks on ASCII values ((c >= 'a' && c <= 'z') || (c >= 'A' && c <= 'Z')) separate consonants from non-alphabetic characters, while a leading space in scanf(" %c", &c) skips any leftover whitespace in the input buffer. For sign classification, the relational arithmetic expression (n > 0) - (n < 0) converts boolean results (1 or 0) into discrete integer cases: 1 for positive, -1 for negative, and 0 (handled by default) for zero.
+
+Relevant Details:
+Language / Compiler : C (GCC / MinGW)
+Compilation & Run   :
+gcc Practical_15.c -o Practical_15 && ./Practical_15
+Status              : Completed and verified with output screenshot in the root PDF file.

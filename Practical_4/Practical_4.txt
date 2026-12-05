@@ -1,2 +1,12 @@
 Aim: Write a C program to take user input of name, age, and marks in three
 subjects. Print the details in a formatted way.
+
+Concept Used:
+Standard input and output in C are handled using functions from <stdio.h>. fgets() safely reads multi-word string input from stdin up to a specified buffer size (sizeof(name)), and an index-based for loop strips the trailing newline character (\n) by replacing it with the null terminator (\0). scanf() reads formatted numeric values (%d for int, %f for float) using the address-of operator (&) to store inputs directly into variable memory locations. Width and alignment specifiers inside printf()—such as %-12s (left-aligned string in a 12-character field) and %6.2f (right-aligned floating-point number with 2 decimal places)—produce clean, tabular console output.
+
+Relevant Details:
+
+Language / Compiler : C (GCC / MinGW)
+Compilation & Run   :
+gcc Practical_4.c -o Practical_4 && ./Practical_4
+Status              : Completed and verified with output screenshot in the root PDF file.

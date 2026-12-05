@@ -1,2 +1,9 @@
 Aim: Write programs for: (a) printing first 10 Fibonacci numbers, (b) sum of even
-numbers till N, (c) use break/continue/goto in a loop.
+numbers till N, (c) use break/continue/goto in a loop.Concept Used:
+Index-based for loops and jump statements control iteration and execution flow in C. Standard for loops iterate across a fixed range to generate the first 10 Fibonacci numbers via state-updating variables (t1, t2, nextVal) and to accumulate the sum of even integers up to N using a modulo divisibility check (k % 2 == 0). Jump statements alter standard loop progression: continue skips the remainder of the current iteration when k == 5, break exits the loop immediately upon reaching k == 5, and goto transfers control unconditionally back to a named label (repeat:) to simulate conditional repetition without a loop construct.
+
+Relevant Details:
+Language / Compiler : C (GCC / MinGW)
+Compilation & Run   :
+gcc Practical_18.c -o Practical_18 && ./Practical_18
+Status              : Completed and verified with output screenshot in the root PDF file.

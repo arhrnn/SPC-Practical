@@ -1,2 +1,11 @@
 Aim: Create a program to count the digits in a number and then print the reverse of
 the number also.
+
+Concept Used:
+A do-while loop is an exit-controlled iterative structure that executes its body at least once before evaluating the loop condition (temp != 0), making it ideal for digit counting and number reversal—including when the input itself is 0. A temporary copy (temp = n) preserves the original number while each iteration extracts the rightmost digit via the modulo operator (temp % 10), shifts the accumulated reversed value left by multiplying by 10 ((reversed * 10) + lastDigit), removes the processed digit using integer division (temp /= 10), and increments the digit counter (digits++).
+
+Relevant Details:
+Language / Compiler : C (GCC / MinGW)
+Compilation & Run   :
+gcc Practical_13.c -o Practical_13 && ./Practical_13
+Status              : Completed and verified with output screenshot in the root PDF file.

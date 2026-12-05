@@ -1,2 +1,11 @@
 Aim: Create a program to add two distances in inch & feet using the concept of
 structures
+
+Concept Used:
+User-defined structures (struct Length) encapsulate related imperial measurement units—integer feet (ft) and floating-point inches (in)—into a single composite data type. Multiple structure variables (first, second, total) are declared and accessed via the dot member-access operator (.) to read inputs and sum corresponding components (first.ft + second.ft and first.in + second.in). When accumulated inches reach or exceed 12.0f, conditional normalization converts excess inches into whole feet using explicit integer type casting ((int)(total.in / 12.0f)), adds them to total.ft, and subtracts the converted inches (extraFeet * 12.0f) so the final distance stays properly formatted.
+
+Relevant Details:
+Language / Compiler : C (GCC / MinGW)
+Compilation & Run   :
+gcc Practical_27.c -o Practical_27 && ./Practical_27
+Status              : Completed and verified with output screenshot in the root PDF file.

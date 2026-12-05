@@ -1,2 +1,11 @@
 Aim: Write the program to print the following pattern (6x6 multiplication table
 pattern)
+
+Concept Used:
+Nested index-based for loops generate a two-dimensional multiplication table by iterating across rows and columns. The outer loop (i from 1 to 6) selects the current row multiplier, while the inner loop (j from 1 to 6) computes and prints each column product (i * j). Using the left-aligned width specifier %-4d inside printf() pads every product to a fixed 4-character column width so numbers align cleanly across rows, and a newline (\n) after each inner loop advances the output to the next row.
+
+Relevant Details:
+Language / Compiler : C (GCC / MinGW)
+Compilation & Run   :
+gcc Practical_17.c -o Practical_17 && ./Practical_17
+Status              : Completed and verified with output screenshot in the root PDF file.

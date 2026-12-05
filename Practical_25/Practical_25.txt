@@ -1,1 +1,10 @@
 Aim: Use array concept to find transpose of a Matrix
+
+Concept Used:
+Two-dimensional arrays (mat[10][10] and trans[10][10]) represent the original and transposed matrices in contiguous memory, where finding the transpose swaps row and column indices across elements. Nested index-based for loops traverse the rows x cols input matrix and assign each element mat[i][j] to trans[j][i], effectively converting rows into columns and columns into rows. A second pair of nested for loops iterates across the inverted dimensions (cols rows by rows columns) to print the resulting transposed matrix.
+
+Relevant Details:
+Language / Compiler : C (GCC / MinGW)
+Compilation & Run   :
+gcc Practical_25.c -o Practical_25 && ./Practical_25
+Status              : Completed and verified with output screenshot in the root PDF file.

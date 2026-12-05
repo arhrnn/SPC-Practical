@@ -1,2 +1,11 @@
 Aim: Write a program to demonstrate different data types and type modifiers. Print
 sizes using sizeof() and perform sample arithmetic operations.
+
+Concept Used:
+C provides fundamental data types (char, int, float, double) along with type modifiers (short, long, long long, unsigned) to control storage size and value ranges, while literal suffixes (U, L, LL, f) explicitly specify constant types. The compile-time sizeof() operator returns memory allocation in bytes (printed with %zu), and  defines platform-specific boundary macros such as INT_MAX and INT_MIN. Matching format specifiers (%hd, %u, %ld, %lld, %Lf) ensure accurate output formatting. Standard arithmetic operators (+, -, *, /, %) perform integer arithmetic by default—where / truncates the fractional part—while explicit type casting (float)x / y converts an operand to floating-point before division to preserve decimal precision.
+
+Relevant Details:
+Language / Compiler : C (GCC / MinGW)
+Compilation & Run   :
+gcc Practical_6.c -o Practical_6 && ./Practical_6
+Status              : Completed and verified with output screenshot in the root PDF file.

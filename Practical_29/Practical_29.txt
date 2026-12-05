@@ -1,2 +1,11 @@
 Aim: Implement in C to store the information of five employees using both
 concepts i.e. array of structure and array within structure.
+
+Concept Used:
+User-defined structures containing nested array members (struct Staff with char fullName[40] and float pay[3]) combine heterogeneous scalar fields and fixed-size arrays under a single composite record, instantiated as an array of structures (struct Staff staffList[5]) to manage multiple employee profiles. An outer index-based for loop reads each employee's ID, name (passed directly as a decayed pointer without &), and three pay components using the dot member-access operator (.) with array subscripting (staffList[i].pay[0..2]). A second pair of nested index-based for loops resets an accumulator (sum = 0.0f) per employee, sums the three pay entries across j, and formats the summary table using left-aligned width specifiers (%-4d, %-10s, %.2f).
+
+Relevant Details:
+Language / Compiler : C (GCC / MinGW)
+Compilation & Run   :
+gcc Practical_29.c -o Practical_29 && ./Practical_29
+Status              : Completed and verified with output screenshot in the root PDF file.

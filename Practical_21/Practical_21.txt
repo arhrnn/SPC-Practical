@@ -1,1 +1,10 @@
 Aim: Experiment with auto, static, register, and extern variables.
+
+Concept Used:
+Storage classes in C (auto, static, extern, and register) define a variable's scope, memory lifetime, default initial value, and storage location. An auto local variable (a) is allocated on the stack and re-initialized on every call to counter(), whereas a static local variable (s) persists in static memory and retains its updated value across multiple function calls. The extern keyword declares a reference to the global variable count defined outside main() without allocating separate storage, while register hints to the compiler to keep the loop counter (i) in a CPU register for faster access.
+
+Relevant Details:
+Language / Compiler : C (GCC / MinGW)
+Compilation & Run   :
+gcc Practical_21.c -o Practical_21 && ./Practical_21
+Status              : Completed and verified with output screenshot in the root PDF file.

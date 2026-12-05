@@ -1,1 +1,10 @@
 Aim: Create a program to check a number is Armstrong or not using for loop.
+
+Concept Used:
+Digit extraction and nested loops are used to verify an Armstrong number (a number equal to the sum of its own digits each raised to the power of the total number of digits). A temporary copy (temp = n) preserves the original input while a while loop counts the digits by repeatedly performing integer division by 10 (temp /= 10). A second while loop isolates each digit from right to left using the modulo operator (temp % 10), an inner index-based for loop computes digit raised to count using repeated integer multiplication (avoiding floating-point rounding issues from pow()), and an accumulator (total) sums the powers before an if-else check compares total against n.
+
+Relevant Details:
+Language / Compiler : C (GCC / MinGW)
+Compilation & Run   :
+gcc Practical_12.c -o Practical_12 && ./Practical_12
+Status              : Completed and verified with output screenshot in the root PDF file.

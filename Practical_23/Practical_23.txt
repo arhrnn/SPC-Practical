@@ -1,1 +1,10 @@
 Aim: Practice while an array of integers is given, find all duplicates in the array. 
+
+Concept Used:
+Nested index-based for loops combined with a parallel boolean tracking array (seen[50] = {0}) detect and report duplicate elements in a 1D integer array without printing repeated matches. The outer loop iterates through each index i, skipping elements already flagged in seen[i] via continue, while the inner loop scans subsequent indices (j = i + 1) to count occurrences (freq) and mark matching positions (seen[j] = 1). Any value with freq > 1 is printed once and sets a state flag (hasDupes = 1), allowing a final conditional check (hasDupes == 0) to output "None" when all elements are unique.
+
+Relevant Details:
+Language / Compiler : C (GCC / MinGW)
+Compilation & Run   :
+gcc Practical_23.c -o Practical_23 && ./Practical_23
+Status              : Completed and verified with output screenshot in the root PDF file.

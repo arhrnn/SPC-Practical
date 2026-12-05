@@ -1,2 +1,11 @@
 Aim: Create a program to add two complex numbers using the concept of structures
 in C.
+
+Concept Used:
+User-defined structures (struct ComplexNum) group the real (float re) and imaginary (float im) components of a complex number into a single composite data type. Passing structures to and returning structures from functions (struct ComplexNum sumComplex(struct ComplexNum x, struct ComplexNum y)) demonstrates call-by-value with composite types: copies of n1 and n2 are passed into sumComplex(), corresponding fields are summed via the dot member-access operator (.), and the resulting structure is returned by value and assigned to total before printing formatted output (%.1f + %.1fi).
+
+Relevant Details:
+Language / Compiler : C (GCC / MinGW)
+Compilation & Run   :
+gcc Practical_28.c -o Practical_28 && ./Practical_28
+Status              : Completed and verified with output screenshot in the root PDF file.

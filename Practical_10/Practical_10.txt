@@ -1,1 +1,10 @@
 Aim: Create a program that calculates grades based on marks using if-else and elseif ladder. Implement a switch-case for displaying grade remarks.
+
+Concept Used:
+Decision-making constructs in C control program flow based on evaluated conditions. An if-else-if ladder validates input bounds using the logical OR operator (marks > 100 || marks < 0) with an early return 0 statement, then sequentially tests descending numeric thresholds (>= 90, >= 80, etc.) to assign a character grade. A switch statement then evaluates the discrete char variable grade against matching case labels, using break statements after each branch to prevent fall-through into subsequent cases and a default branch to handle unexpected values.
+
+Relevant Details:
+Language / Compiler : C (GCC / MinGW)
+Compilation & Run   :
+gcc Practical_10.c -o Practical_10 && ./Practical_10
+Status              : Completed and verified with output screenshot in the root PDF file.

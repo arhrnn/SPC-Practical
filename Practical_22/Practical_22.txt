@@ -1,3 +1,12 @@
 Aim: Create a program to store marks of students in an array, calculate total,
 average, and find highest/lowest marks. Also implement a 2D array for matrix
 addition
+
+Concept Used:
+One-dimensional and two-dimensional arrays store fixed-size collections of homogeneous elements in contiguous memory locations, accessed via zero-based indexing. A 1D array (scores[5]) traversed with index-based for loops aggregates student marks into sum, computes a floating-point average via explicit type casting ((float)sum / 5), and tracks highest and lowest values by seeding both with scores[0] and comparing subsequent elements. Two-dimensional arrays (mat1[2][2], mat2[2][2], res[2][2]) represent 2x2 matrices using row (r) and column (c) indices, where nested for loops read matrix inputs and perform element-wise addition (res[r][c] = mat1[r][c] + mat2[r][c]).
+
+Relevant Details:
+Language / Compiler : C (GCC / MinGW)
+Compilation & Run   :
+gcc Practical_22.c -o Practical_22 && ./Practical_22
+Status              : Completed and verified with output screenshot in the root PDF file.
